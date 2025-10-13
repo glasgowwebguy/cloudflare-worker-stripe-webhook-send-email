@@ -49,7 +49,7 @@ async function handleRequest(request) {
 async function sendOrderConfirmationEmail(customerEmail, orderId, amountTotal) {
   const resendApiKey = RESEND_API_KEY; // Use environment variable
   const emailPayload = {
-    from: 'info@paintguard.uk', // Your verified Resend sender email
+    from: 'contact@email.uk', // Your verified Resend sender email
     to: customerEmail,
     subject: 'Order Confirmation - PaintGuard',
     html: `
